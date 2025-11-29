@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://bjefldeens3o0"]
+
+[ext_resource type="Script" uid="uid://dcboxe44nsrcw" path="res://script/systems/SysGridRenderInitialize.gd" id="1_a0tk4"]
+[ext_resource type="Script" uid="uid://cnxim7ruajfp4" path="res://script/systems/SysGridDataInitialize.gd" id="2_r3fl7"]
+[ext_resource type="Script" uid="uid://d2yt5or02wonp" path="res://script/helper/EcsFunctions.gd" id="4_r3fl7"]
+
+[node name="Node3D" type="Node3D" unique_id=1918000111]
+
+[node name="mainNode" type="Node" parent="." unique_id=717064219]
+
+[node name="entities" type="Node" parent="mainNode" unique_id=1553712870]
+
+[node name="Camera" type="Node" parent="mainNode/entities" unique_id=789183632]
+
+[node name="Camera3D" type="Camera3D" parent="mainNode/entities/Camera" unique_id=406650387]
+transform = Transform3D(0.035515696, 0.7566756, -0.6528252, -0.041104697, 0.6537905, 0.7555584, 0.9985234, -1.8653832e-09, 0.05432275, -1.376172, 2.9371772, 0)
+
+[node name="systems" type="Node" parent="mainNode" unique_id=1005448233]
+
+[node name="SysClassGridDataInitialize" type="Node" parent="mainNode/systems" unique_id=65658306]
+script = ExtResource("2_r3fl7")
+metadata/_custom_type_script = "uid://cnxim7ruajfp4"
+
+[node name="SysClassGridRenderInitialize" type="Node" parent="mainNode/systems" unique_id=181932188]
+script = ExtResource("1_a0tk4")
+metadata/_custom_type_script = "uid://dcboxe44nsrcw"
+
+[node name="helperScripts" type="Node" parent="." unique_id=563224464]
+
+[node name="EcsClassFunctions" type="Node" parent="helperScripts" unique_id=2120607986]
+script = ExtResource("4_r3fl7")
+metadata/_custom_type_script = "uid://d2yt5or02wonp"
